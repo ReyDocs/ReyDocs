@@ -3,7 +3,7 @@
 
 <img src="https://github.com/ReyDocs.png?size=300" width="150" alt="Reighnald Jay Duque's profile picture" />
 
-# Hi there, I'm Reighnald Duque👋
+# Hi there, I'm Reighnald Duque
 
 **Computer Science Student at the University of the Philippines Mindanao**
 
@@ -15,7 +15,7 @@
 
 </div>
 
-## 🚀 Top Projects
+##  Top Projects
 
 | Project | About | Built with |
 | :-- | :-- | :-- |
@@ -24,7 +24,7 @@
 | **[Mini Intrusion Detection System](https://github.com/ReyDocs/SPARCS_miniIDS)** | A real-time network monitor that combines signature-based detection with machine learning to flag unusual traffic. | Python, Scapy, Streamlit |
 | **[Cardiff](https://github.com/zcalifornia-ph/cardiff)**<br>Open-source contributor | A "business cards as code" platform for print-ready identity materials. I contributed a fix that checks required identity fields before compilation. | Python, FastAPI |
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
