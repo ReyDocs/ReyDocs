@@ -15,7 +15,7 @@
 
 </div>
 
-##  Top Projects
+##  What I've built so far
 
 | Project | About | Built with |
 | :-- | :-- | :-- |
@@ -23,6 +23,17 @@
 | **[Davao City Ambulance Dispatch](https://github.com/ReyDocs/ambulance-dispatch-system)** | A map-based dispatch tool that sends the nearest ambulance and finds the right hospital, using graph algorithms written from scratch. Group project. | React, Leaflet, FastAPI |
 | **[Mini Intrusion Detection System](https://github.com/ReyDocs/SPARCS_miniIDS)** | A real-time network monitor that combines signature-based detection with machine learning to flag unusual traffic. | Python, Scapy, Streamlit |
 | **[Cardiff](https://github.com/zcalifornia-ph/cardiff)**<br>Open-source contributor | A "business cards as code" platform for print-ready identity materials. I contributed a fix that checks required identity fields before compilation. | Python, FastAPI |
+
+<div align = "center">
+  
+## What I'm up to now
+
+**Rey's Notes**
+<img src = >
+
+
+
+</div>
 
 ## GitHub Stats
 
