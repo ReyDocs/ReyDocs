@@ -28,8 +28,9 @@
   
 ## What I'm up to now
 
-**Rey's Notes**
-<img src = >
+### [Rey's Notes](https://github.com/ReyDocs/rey-notes)
+A documentation repository cotaining what I learn in tech
+<img src = https://github.com/ReyDocs/rey-notes/blob/610b37b256d00763ef673aa7f689b6db550d4b2a/public/images/2.png >
 
 
 
